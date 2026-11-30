@@ -1,5 +1,7 @@
 <div align="center">
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20my%20mods-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/pogkai)
+
 <img src="docs/images/banner.jpg" alt="An F-16 lit by a flare at night with a second jet breaking away" width="100%">
 
 <br>
