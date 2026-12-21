@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- Distant flares now shrink with distance instead of holding half their close-up size: default `farShare` 0.5 to 0.03, so a flare far away is a small point, not a large bright spot.
+- Default `trailPixels` 5 to 1.5, so a fast flare far away no longer shows as a bright line. If you have edited `Settings.cfg`, set these two values yourself.
+
 ## 1.1.1
 
 - Restrict Aeronautic Flares smoke trails to fired BDArmory missiles. Bombs, torpedoes and depth charges retain their own effects.

@@ -39,7 +39,7 @@ A visual add-on for [BDArmory](https://github.com/BrettRyland/BDArmory). It redr
 
 ## Installation
 
-1. Download `AeronauticFlares_1.1.1.zip` from the [latest release](https://github.com/PogKai/ksp-aeronautic-flares/releases/latest).
+1. Download `AeronauticFlares_1.1.2.zip` from the [latest release](https://github.com/PogKai/ksp-aeronautic-flares/releases/latest).
 2. Copy the archive's `GameData/AeronauticFlares` folder into your KSP `GameData/` folder.
 3. Fire.
 
@@ -70,11 +70,11 @@ A visual add-on for [BDArmory](https://github.com/BrettRyland/BDArmory). It redr
 | `glarePixels` / `corePixels` | 420 / 44 | Halo and flame radius at full brightness, up close |
 | `gain` | 4 | Colour multiplier, so the flame's heart saturates to white |
 | `flameStreak` | 3 | How far the white-hot core streams back in the airstream (0: round); more by day |
-| `trailPixels` | 5 | Narrowest the trail is drawn |
+| `trailPixels` | 1.5 | Narrowest the trail is drawn |
 | `zoomReferenceFov` | 0 | The field of view (degrees) the pixel sizes are meant for; zoomed in past it, flames and halos shrink in proportion, down to 8%. 0 leaves them fixed; try your normal field of view, such as 60 |
 | `lightIntensity` / `lightRange` | 1.5 / 25 | The flare's light on the aircraft and ground (range in m) |
 | `fullSizeDistance` | 25 | Out to here (m) a flare keeps its full size |
-| `farShare` | 0.5 | The least a far flare's glare shrinks to |
+| `farShare` | 0.03 | The least a far flare's glare shrinks to |
 | `overlapDim` | 0.5 | How much overlapping halos dim each other |
 | `fadeSeconds` | 0.8 | The burn-out fade (0 cuts off) |
 | `dayGlare` / `dayCore` / `dayLight` | 0.45 / 0.8 / 0.1 | What the halo, flame and light shrink to in full daylight |

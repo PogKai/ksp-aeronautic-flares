@@ -4,7 +4,7 @@ namespace AeronauticFlares
     // in-game window's PluginData/user.cfg (FlareSettingsStore); the offline harness sets them directly.
     static class FlareSettings
     {
-        public const string Version = "1.1.1";
+        public const string Version = "1.1.2";
 
         public static bool Enabled = true;
         public static bool Trail = true;
@@ -21,7 +21,7 @@ namespace AeronauticFlares
         // of the flame it sweeps off (0: a round core). Daylight stretches it further, as there is no glare to round it
         public static float FlameStreak = 3f;
         // Narrowest the trail is drawn, pixels at 1440p
-        public static float TrailPixels = 5f;
+        public static float TrailPixels = 1.5f;
         // The field of view (degrees) at which the pixel sizes above are meant; zoomed in past it they shrink in proportion. 0 leaves them fixed.
         public static float ZoomReferenceFov = 0f;
         // The flare's light on the aircraft and ground around it: intensity at full brightness, and reach in metres
@@ -30,7 +30,7 @@ namespace AeronauticFlares
         // What the halo, the flame's size and the light shrink to in full daylight, as a share of their night values
         // Out to this distance a flare keeps its full pixel size; past it the glare shrinks as 1/sqrt(distance), down to FarShare
         public static float FullSizeDistance = 25f;
-        public static float FarShare = 0.5f;
+        public static float FarShare = 0.03f;
         // How much overlapping halos on screen dim each other, so a salvo seen from afar does not add up to white
         public static float OverlapDim = 0.5f;
         // Seconds before the end of its life over which a flare burns out, dimming to nothing (0: cuts off)
